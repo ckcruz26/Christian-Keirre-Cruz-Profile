@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">💡 Core Skills & Focus Areas:<br><br>Test Automation (Selenium WebDriver, Playwright, Katalon Studio, Cypress and Robot Framework)<br><br>Manual & Exploratory Testing<br><br>Software Development Best Practices<br><br>Software Testing Best Practices <br><br>SDLC & Agile Methodologies<br><br>🚀 Always learning, improving, and exploring better ways to make testing smarter, faster, and more effective.</p>
+<p align="left">💡 Core Skills & Focus Areas:<br><br>Test Automation (Selenium WebDriver, Playwright, Katalon Studio, Cypress, Appium, Webdriver IO (Mobile) and Robot Framework)<br><br>Manual & Exploratory Testing<br><br>Software Development Best Practices<br><br>Software Testing Best Practices <br><br>SDLC & Agile Methodologies<br><br>🚀 Always learning, improving, and exploring better ways to make testing smarter, faster, and more effective.</p>
 
 ###
 
